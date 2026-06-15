@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "90050056364",
+    "project_id": "rapidotracker",
+    "storage_bucket": "rapidotracker.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90050056364:android:ad941a74c38c7bfa6b8f09",
+        "android_client_info": {
+          "package_name": "com.fnext.rapidotracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCnC82sEvS7P_v_kVhs4joBokC_j0z1STc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
